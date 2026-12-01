@@ -111,7 +111,7 @@ jobs:
           ref: ${{ env.TAG }}
       # Download by name: docker/build-push-action also uploads a ".dockerbuild"
       # build record as an artifact, which download-artifact cannot extract.
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           name: python-dist
           path: artifacts
